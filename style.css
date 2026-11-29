@@ -1,23 +1,32 @@
-.general{
+header, .contents{
+    padding: 10px solid;
     border: 1px solid black ;
-    padding: 10px;
     margin: 10px;
 }
-.contents{
-    display:flex;
-}
-header{
-    justify-content: center;
+.sidebar{
+    position: sticky;
+    top: 24px;
 }
 nav{
-    
-    display:flex;
+    display: flex;
+    justify-content: center;
+}
+nav div, .sidebar div{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
 }
 
-footer{
-    border-image-source:url("Images/weapon_frame.png") 36;
-    border-image-slice:36 36 36 36;
-    border-image-width:20px 20px 20px 20px;
-    border-image-outset:0px 0px 0px 0px;
-    border-image-repeat:stretch stretch;
+main{
+    display: flex;
+}
+.hobbies{
+    display: flex;
+}
+.hobbies section,.hobby-info{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
 }
